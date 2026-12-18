@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from /content/charts.py import (
+from charts import (
     chart_city_bar,
     chart_resolution_hist,
     chart_corr_heatmap
