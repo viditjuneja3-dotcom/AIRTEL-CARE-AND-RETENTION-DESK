@@ -1,3 +1,4 @@
+%%writefile tests/test_charts.py
 
 import matplotlib
 matplotlib.use("Agg")
@@ -5,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from charts import (
+from /content/charts.py import (
     chart_city_bar,
     chart_resolution_hist,
     chart_corr_heatmap
@@ -70,3 +71,4 @@ def test_corr_heatmap_title_has_a_digit():
     )
 
     plt.close(fig)
+
