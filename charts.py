@@ -1,3 +1,5 @@
+%%writefile charts.py
+
 
 import matplotlib
 matplotlib.use("Agg")
