@@ -1,0 +1,8 @@
+!streamlit run /content/app.py --server.port 8501 --server.headless true &
+
+
+
+
+from google.colab import output
+
+output.serve_kernel_port_as_window(8501)
